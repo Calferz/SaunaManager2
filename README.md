@@ -1,4 +1,4 @@
-# Saunamanager2
+# SaunaManager2
 
 サウナ施設向けの **入退館・会計確認アプリ**（iOS / SwiftUI）。
 NFCタグ（ロッカーごと）のスキャンで入退館を記録し、利用内容を Google スプレッドシートへ自動で記録します。
